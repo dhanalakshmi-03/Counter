@@ -1,0 +1,35 @@
+@import url('https://fonts.cdnfonts.com/css/products-sans');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: "product sans", sans-serif;
+    height: 100vh;
+}
+.counter_container{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    margin:250px auto ;
+    width: 450px;
+    background-color: blue;
+    border-radius: 20px;
+    padding: 20px 30px;
+    box-shadow: 10px 10px 50px rgb(0, 255, 17);
+}
+.button{
+    font-size: 100px;
+    background: none;
+    border: none;
+    font-weight: bold;
+}
+.counter_data{
+    font-size: 100px;
+    font-weight: bold;
+}
